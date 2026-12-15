@@ -74,3 +74,4 @@ I/O setups live under `%APPDATA%\Avid\Pro Tools\IO Settings` and templates under
 Pro Tools, Avid and the Avid logo are trademarks of Avid Technology, Inc. Windows is a trademark of Microsoft Corporation. All other product names, plugin names and session format references belong to their respective owners.
 
 <!-- m:c2196ec42b -->
+
